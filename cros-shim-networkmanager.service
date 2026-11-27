@@ -1,0 +1,11 @@
+[Unit]
+Description=ChromeOS D-Bus shim (networkmanager)
+After=dbus.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/cros-shim-networkmanager
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

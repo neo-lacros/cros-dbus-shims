@@ -1,0 +1,11 @@
+[Unit]
+Description=ChromeOS D-Bus shim (logind)
+After=dbus.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/cros-shim-logind
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

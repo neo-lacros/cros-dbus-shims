@@ -1,0 +1,11 @@
+[Unit]
+Description=ChromeOS D-Bus shim (timedate)
+After=dbus.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/cros-shim-timedate
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

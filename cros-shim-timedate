@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/cros-dbus-shimd --service=timedate "$@"

@@ -1,0 +1,11 @@
+[Unit]
+Description=ChromeOS D-Bus shim (udisks2)
+After=dbus.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/cros-shim-udisks2
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
